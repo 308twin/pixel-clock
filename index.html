@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <title>Nanshan Pixel Clock</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="frame" aria-label="像素时钟">
+      <canvas id="screen" width="640" height="444" aria-hidden="true"></canvas>
+      <p class="sr-only" id="readout" aria-live="polite">像素时钟读取中</p>
+      <div class="buttons" aria-label="显示控制">
+        <button id="paletteButton" type="button" title="切换配色">PAL</button>
+        <button id="fullscreenButton" type="button" title="全屏">MAX</button>
+      </div>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
